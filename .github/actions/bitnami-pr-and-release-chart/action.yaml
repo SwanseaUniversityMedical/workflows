@@ -1,4 +1,4 @@
-name: 'PR and Release Chart'
+name: 'PR and Release Chart.'
 inputs:
   ref:
     description: "Name of the release asset."

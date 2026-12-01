@@ -120,7 +120,7 @@ runs:
         done
       env:
         BUILD_CONTEXT: ${{ steps.prepare-build-context.outputs.build-context }}
-        SONAR_IMAGE: harbor.ukserp.ac.uk/github-workflows/sonar-dotnet-10:1.0.1
+        SONAR_IMAGE: harbor.ukserp.ac.uk/github-workflows/sonar-dotnet-10:1.1.0
         PROJECT_NAME: ${{ inputs.project-name }}
         PROJECT_FILE: ${{ inputs.project-file }}
         PROJECT_CONTEXT: ${{ inputs.project-context }}
@@ -170,7 +170,7 @@ runs:
         done
       env:
         BUILD_CONTEXT: ${{ steps.prepare-build-context.outputs.build-context }}
-        SONAR_IMAGE: harbor.ukserp.ac.uk/github-workflows/sonar-dotnet-10:1.0.1
+        SONAR_IMAGE: harbor.ukserp.ac.uk/github-workflows/sonar-dotnet-10:1.1.0
         PROJECT_NAME: ${{ inputs.project-name }}
         PROJECT_FILE: ${{ inputs.project-file }}
         PROJECT_CONTEXT: ${{ inputs.project-context }}

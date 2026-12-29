@@ -99,7 +99,7 @@ runs:
           ['@semantic-release/exec@6.0.3']
         plugins: |-
           [
-            ['@semantic-release/exec@6.0.3', {
+            ['@semantic-release/exec', {
               "analyzeCommitsCmd": "([ \"${commits.length}\" -gt 0 ] && printf \"%s\" \"${{ steps.determine-release.outputs.release }}\") || true",
             }]
           ]
